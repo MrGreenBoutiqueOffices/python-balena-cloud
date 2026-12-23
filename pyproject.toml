@@ -20,7 +20,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-dependencies = ["aiohttp>=3.13.0,<4.0.0", "yarl>=1.22.0,<2.0.0", "mashumaro>=3.17,<4.0", "orjson>=3.11.3,<4.0.0"]
+dependencies = ["aiohttp>=3.13.0,<4.0.0", "yarl>=1.22.0,<2.0.0", "mashumaro>=3.17,<4.0"]
 
 [project.urls]
 homepage = "https://github.com/MrGreenBoutiqueOffices/python-balena-cloud"
@@ -34,18 +34,18 @@ dev = [
   "aresponses==3.0.0",
   "codespell==2.4.3",
   "covdefaults==2.3.0",
-  "coverage[toml]==7.17.0",
+  "coverage[toml]==7.18.0",
   "pre-commit-hooks==6.0.0",
-  "prek==0.5.7",
-  "pylint==4.1.3",
-  "pytest==9.1.1",
-  "pytest-asyncio==1.4.0",
+  "prek==0.6.2",
+  "pylint==4.2.1",
+  "pytest==9.2.0",
+  "pytest-asyncio==1.5.0",
   "pytest-cov==7.1.0",
-  "ruff==0.17.2",
-  "syrupy==6.1.1",
-  "ty==0.0.91",
+  "ruff==0.17.8",
+  "syrupy==7.0.4",
+  "ty==1.5.0",
   "yamllint==1.38.0",
-  "zizmor==1.31.1",
+  "zizmor==1.33.1",
 ]
 
 [tool.coverage.run]
@@ -113,4 +113,4 @@ max-complexity = 25
 
 [build-system]
 build-backend = "uv_build"
-requires = ["uv_build>=0.13.1,<0.14"]
+requires = ["uv_build>=0.14,<0.15"]
